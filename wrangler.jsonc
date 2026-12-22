@@ -7,7 +7,7 @@
   "mtls_certificates": [
     {
       "binding": "MUD_ORIGIN_MTLS",
-      "certificate_id": "6015b318-1e10-4584-aa26-6673afd1e5d4",
+      "certificate_id": "17ead9da-4def-4723-b398-237732c5ab22",
     },
   ],
   "workers_dev": true,
