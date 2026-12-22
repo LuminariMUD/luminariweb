@@ -39,7 +39,7 @@ Never describe direct Telnet as encrypted.
 | Worker                  | `luminari-web`                                              |
 | Browser origin          | `https://web.luminarimud.com`                               |
 | Managed binding         | `MUD_ORIGIN_MTLS`                                           |
-| Current certificate ID  | `6015b318-1e10-4584-aa26-6673afd1e5d4`                      |
+| Current certificate ID  | `17ead9da-4def-4723-b398-237732c5ab22`                      |
 | mTLS origin             | `https://mud-origin.luminarimud.com/gateway/ws`             |
 | Public status           | `https://mud-status.luminarimud.com/mtls-health.json`       |
 | Apache config           | `/etc/apache2/conf-enabled/luminari-mud-origin-status.conf` |
